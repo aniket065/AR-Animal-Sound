@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: Animalimagelibrary
+  m_EditorClassIdentifier: 
+  m_GuidLow: 5063132198426765342
+  m_GuidHigh: 11745835853687779249
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5416148845717090342
+      m_GuidHigh: 4970788883401093033
+    m_SerializedTextureGuid:
+      m_GuidLow: 4513774888221536709
+      m_GuidHigh: 10030723120884336555
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: panda
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5372722167513958366
+      m_GuidHigh: 15468350904386491055
+    m_SerializedTextureGuid:
+      m_GuidLow: 11863859518395984414
+      m_GuidHigh: 2921680396707854522
+    m_Size: {x: 0.1, y: 0.0925926}
+    m_SpecifySize: 1
+    m_Name: lion
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5636223713014890963
+      m_GuidHigh: 7975290753452339109
+    m_SerializedTextureGuid:
+      m_GuidLow: 11584628558852886905
+      m_GuidHigh: 8213132428633566312
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: cat
+    m_Texture: {fileID: 0}

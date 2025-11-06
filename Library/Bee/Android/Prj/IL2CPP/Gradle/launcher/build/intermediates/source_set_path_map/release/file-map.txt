@@ -1,0 +1,11 @@
+com.ARANIMAL.ARAnimalSound.launcher-jetified-arcore_client-0 C:\Users\anike\.gradle\caches\transforms-3\8f56f7bd0e5bdc0c456829721fdd8247\transformed\jetified-arcore_client\res
+com.ARANIMAL.ARAnimalSound.launcher-pngs-1 C:\Users\anike\AR  Animal Sound\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\generated\res\pngs\release
+com.ARANIMAL.ARAnimalSound.launcher-resValues-2 C:\Users\anike\AR  Animal Sound\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\generated\res\resValues\release
+com.ARANIMAL.ARAnimalSound.launcher-rs-3 C:\Users\anike\AR  Animal Sound\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\generated\res\rs\release
+com.ARANIMAL.ARAnimalSound.launcher-mergeReleaseResources-4 C:\Users\anike\AR  Animal Sound\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\intermediates\incremental\release\mergeReleaseResources\merged.dir
+com.ARANIMAL.ARAnimalSound.launcher-mergeReleaseResources-5 C:\Users\anike\AR  Animal Sound\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+com.ARANIMAL.ARAnimalSound.launcher-merged_res-6 C:\Users\anike\AR  Animal Sound\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\intermediates\merged_res\release
+com.ARANIMAL.ARAnimalSound.launcher-main-7 C:\Users\anike\AR  Animal Sound\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\res
+com.ARANIMAL.ARAnimalSound.launcher-release-8 C:\Users\anike\AR  Animal Sound\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\release\res
+com.ARANIMAL.ARAnimalSound.launcher-packaged_res-9 C:\Users\anike\AR  Animal Sound\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\packaged_res\release
+com.ARANIMAL.ARAnimalSound.launcher-packaged_res-10 C:\Users\anike\AR  Animal Sound\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\xrmanifest.androidlib\build\intermediates\packaged_res\release
